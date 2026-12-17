@@ -1,4 +1,3 @@
-"""Train a phishing URL classifier from a CSV with columns url,label (1 = phishing)."""
 import sys
 from urllib.parse import urlsplit
 import pandas as pd
